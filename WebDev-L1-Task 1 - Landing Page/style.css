@@ -1,0 +1,164 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+
+#nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: antiquewhite;
+    padding: 10px;
+}
+
+#nav p{
+    font-weight: bold;
+    font-size: x-large;
+    color: #4E47FF;
+    cursor: pointer;
+}
+
+#nav p:hover{
+    color: blueviolet;
+}
+
+.bannerImageContainer{
+    width: auto;
+    margin: 30px;
+}
+
+.bannerImage{
+    border-radius: 15px;
+    max-width: 1300px;
+}
+
+#banner{
+    max-width: 1300px;
+    border-radius: 15px;
+    margin: 30px;
+    height: auto;
+    padding: 30px;
+    background-color: rgb(214, 241, 241);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#productive #info{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+}
+
+#productive #info div{
+    height: 150px;
+    width: 150px;
+}
+
+#about{
+    background-color: rgb(214, 241, 241);
+    max-width: 1300px;
+    margin: 30px;
+    height: 200px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+#features h1{
+    text-align: center;
+    font-size: 40px;
+}
+
+.feature-flex{
+    display: flex;
+    gap: 20px;
+    max-width: 1300px;
+    margin: 0 auto 0 auto;
+}
+
+.feature-flex div{
+    border: 2px solid black;
+    width: auto;
+    height: auto;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: rgb(214, 241, 241);;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+#footer{
+    max-width: 1250px;
+    border-radius: 15px;
+    margin: 40px auto 0 auto;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(194, 218, 218);
+    height: auto;
+    padding: 30px;
+}
+
+#social{
+    display: flex;
+    gap: 20px;
+    
+}
+
+#social i{
+    font-size: x-large;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 576px){
+    #nav{
+        flex-direction: column;
+        align-items: start;
+        margin-bottom: 30px;
+    }
+
+    .feature-flex{
+        flex-direction: column;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .bannerImageContainer{
+        margin: 0%;
+    }
+
+    .bannerImage{
+        max-width: 520px; 
+        margin: auto;       
+    }
+
+    .banner{
+        justify-content: start;
+        align-items: start;
+        margin: 30px;
+        padding: 30px;
+        font-size: 0.7em;
+        max-width: 520px;
+        margin: 30px;
+    }
+
+    #footer{
+        flex-direction: column;
+        justify-content: start;
+        gap: 20px;
+        width: 520px;
+        border-radius: 0%;
+    }
+}

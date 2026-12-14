@@ -1,0 +1,160 @@
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+body{
+  background-color: #e1f3f7;
+}
+
+.image-container{
+    margin-top: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#intro-image{
+    border-radius: 50%;
+    width: 400px;
+    height: 400px;
+}
+
+#intro-heading{
+  text-align: center;
+  margin-top: 50px;
+  font-size: 60px;
+}
+
+#intro{
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.anchor{
+  color: blue;
+  cursor: pointer;
+}
+
+.anchor:hover{
+  text-decoration: underline;
+}
+
+#social-button-container{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+#about{
+  text-align: center;
+  margin-top: 100px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+#techs-heading{
+  margin-top: 100px;
+  text-align: center;
+}
+
+#techs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  margin: 50px auto 0;
+  justify-items: center; 
+  align-items: center; 
+}
+
+#techs div{
+  border: 2px solid black;
+  height: 100px;
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: aquamarine;
+  border-radius: 20px;
+  font-size: larger;
+  font-weight: bold;
+}
+
+#techs div:hover{
+  background-color: blueviolet;
+}
+
+#footer{
+  text-align: center;
+  font-weight: bold;
+  margin-top: 50px;
+  margin-bottom: 10px;
+}
+
+@media screen and (max-width: 576px){
+
+    .image-container{
+      margin-left: 40px;
+      justify-content: start;
+      align-items: start;
+    }
+
+    #intro-image{
+      width: 200px;
+      height: 200px;
+    }
+
+    #intro-heading{
+      text-align: left;
+      margin-left: 40px;
+      font-size: 30px;
+    }
+
+    #intro{
+      text-align: left;
+      margin-left: 40px;
+      margin-right: 40px;
+    }
+
+    #social-button-container{
+      flex-direction: column;
+      justify-content: start;
+      margin-left: 40px;
+    }
+
+    #about{
+      text-align: left;
+      margin-left: 40px;
+    }
+
+
+    #techs-heading{
+      text-align: left;
+      margin-left: 40px;
+    }
+
+    #techs{
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: start;
+      align-items: start;
+      padding-left: 40px;
+    }
+
+    #footer{
+      text-align: left;
+      margin-left: 40px;
+    }
+}
